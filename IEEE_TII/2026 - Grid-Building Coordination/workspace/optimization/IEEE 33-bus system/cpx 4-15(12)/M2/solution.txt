@@ -1,0 +1,48 @@
+Read LP format model from file C:\Users\PENGXI~1\AppData\Local\Temp\tmplwmaf7ac.pyomo.lp
+Reading time = 0.02 seconds
+x1: 1236 rows, 1108 columns, 3723 nonzeros
+Set parameter TimeLimit to value 1500
+Set parameter MIPGap to value 0.01
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 185H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 22 logical processors, using up to 22 threads
+
+Non-default parameters:
+TimeLimit  1500
+MIPGap  0.01
+
+Optimize a model with 1236 rows, 1108 columns and 3723 nonzeros (Min)
+Model fingerprint: 0xefe656d0
+Model has 396 linear objective coefficients
+Model has 4 quadratic objective terms
+Variable types: 996 continuous, 112 integer (112 binary)
+Coefficient statistics:
+  Matrix range     [1e-08, 1e+04]
+  Objective range  [6e-04, 1e+03]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [6e-03, 1e+06]
+  RHS range        [6e-03, 1e+04]
+
+Presolve removed 774 rows and 945 columns
+Presolve time: 0.01s
+Presolved: 462 rows, 163 columns, 1375 nonzeros
+Presolved model has 4 quadratic objective terms
+Variable types: 133 continuous, 30 integer (30 binary)
+Found heuristic solution: objective 218.7265187
+
+Root relaxation: objective 1.831635e+02, 376 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  183.16354    0   17  218.72652  183.16354  16.3%     -    0s
+H    0     0                     183.9534603  183.16354  0.43%     -    0s
+
+Explored 1 nodes (376 simplex iterations) in 0.04 seconds (0.02 work units)
+Thread count was 22 (of 22 available processors)
+
+Solution count 2: 183.953 218.727 
+
+Optimal solution found (tolerance 1.00e-02)
+Best objective 1.839534603291e+02, best bound 1.831635373163e+02, gap 0.4294%

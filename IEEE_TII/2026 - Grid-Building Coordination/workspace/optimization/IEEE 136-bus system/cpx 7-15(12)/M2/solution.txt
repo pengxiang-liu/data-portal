@@ -1,0 +1,61 @@
+Read LP format model from file C:\Users\PENGXI~1\AppData\Local\Temp\tmp3oovb9ww.pyomo.lp
+Reading time = 0.03 seconds
+x1: 4236 rows, 4464 columns, 13601 nonzeros
+Set parameter TimeLimit to value 1500
+Set parameter MIPGap to value 0.015
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 185H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 22 logical processors, using up to 22 threads
+
+Non-default parameters:
+TimeLimit  1500
+MIPGap  0.015
+
+Optimize a model with 4236 rows, 4464 columns and 13601 nonzeros (Min)
+Model fingerprint: 0x0cdf0cf0
+Model has 1716 linear objective coefficients
+Model has 12 quadratic objective terms
+Variable types: 4128 continuous, 336 integer (336 binary)
+Coefficient statistics:
+  Matrix range     [6e-10, 1e+04]
+  Objective range  [1e-05, 1e+03]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [3e-04, 1e+06]
+  RHS range        [3e-04, 1e+04]
+Warning: Model contains large matrix coefficient range
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+
+Presolve removed 1834 rows and 1307 columns
+Presolve time: 0.04s
+Presolved: 2402 rows, 3157 columns, 9458 nonzeros
+Presolved model has 12 quadratic objective terms
+Variable types: 3082 continuous, 75 integer (75 binary)
+Found heuristic solution: objective 945.2459851
+
+Root relaxation: objective 9.129837e+02, 4662 iterations, 0.04 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  912.98366    0   43  945.24599  912.98366  3.41%     -    0s
+H    0     0                     921.0408936  912.98366  0.87%     -    0s
+
+Cutting planes:
+  Learned: 9
+  Gomory: 10
+  Implied bound: 12
+  MIR: 78
+  RLT: 6
+  Relax-and-lift: 9
+  PSD: 3
+
+Explored 1 nodes (4662 simplex iterations) in 0.22 seconds (0.11 work units)
+Thread count was 22 (of 22 available processors)
+
+Solution count 2: 921.041 945.246 
+
+Optimal solution found (tolerance 1.50e-02)
+Warning: max bound violation (1.7237e-06) exceeds tolerance
+Best objective 9.210408935574e+02, best bound 9.129836638961e+02, gap 0.8748%
